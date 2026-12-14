@@ -1,14 +1,14 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=3481FE&height=250&width=400&section=header&text=Agent%20서비스%20개발자%20'임정민'%20입니다.%20&fontSize=50&fontColor=FFFFFF)
+![header](https://capsule-render.vercel.app/api?type=waving&color=3481FE&height=250&width=400&section=header&text=AI%20Engineer%20'임정민'%20입니다.%20&fontSize=50&fontColor=FFFFFF)
   
 <div align="center">   
   
 ## 👋 Introduction
 
-#### 3년차 Agent 서비스 개발자 ‘임정민’입니다.
+#### 3년차 AI Engineer ‘임정민’입니다.
 <br>
 
 #### [Agent 서비스 오케스트레이터]
-월 평균 4만명 사용자, 150만건 트래픽을 처리하는 Agent 서비스 Orchestration 서버를 전담하였습니다.
+115개 영업지점 멀티 에이전트와 월 평균 4만명 사용자 · 150만건 요청의 Agent 서비스를 개발합니다.
 <br>
 
 #### [ML Workflow 전반에 대한 경험]
@@ -24,21 +24,22 @@ Serving · AutoML 플랫폼 개발과 NER 모델 Training 경험이 있습니다
 
 |Organization|Period|Project|Description|Role|
 |:---:|:---:|:---:|:---:|:---:|
-|GENON|2026.06 ~ <br>ing|삼성 카드 Agent|삼성 카드 사내 Agent 서비스| 금융권 Agent Workflow 개발|
-|ENSSEL|2025.08 ~ 2026.05|DS Assistant|삼성 DS 사내 생성형 AI 서비스|LangChain · LangGraph 서버 <br> 개발 및 운영|
-|-|2024.08 ~ 2025.06|AI Platform Serve|삼성 DS On-Premise <br> MLOps 플랫폼|Kserve 서빙 · Katib AutoML · Keycloak       인증 시스템 구축|
-|-|2024.04 ~ 2024.07|QMS LLM|보고서·메일 생성 LLM <br>서비스|사원명 · 부서명 NER Model Training|
+|GENON|2026.06 - 현재|영업지점 AX<br>(2026.07 - 현재)|삼성카드 영업지점 LLM <br> 멀티 에이전트|에이전트 · MCP · 배치 서버 개발|
+|ENSSEL|2024.04 - 2026.06|DS Assistant<br>(2025.08 - 2026.06)|삼성 DS 사내 생성형 AI 서비스|LangChain · LangGraph 서버 <br> 개발 및 운영|
+|-|-|MARU LLM (POC)<br>(2025.07 - 2025.08)|주간 보고서 · 실적 데이터 <br> Agent 서비스|ChromaDB 임베딩 · 의도 분류 <br> Agent 프롬프팅|
+|-|-|AIP Platform<br>(2024.07 - 2025.04)|삼성 DS On-Premise <br> MLOps 플랫폼|KServe 서빙 · Katib AutoML · Keycloak 인증 시스템 구축|
+|-|-|QMS LLM<br>(2024.04 - 2024.06)|보고서 · 메일 생성 LLM <br>서비스|사원명 · 직급명 · 부서명 NER 모델 개발|
 
 ## 🛠 Tech Stack 
 
 #### &emsp; - Languages
 #### &emsp; <img src="https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white"> ![Bash](https://img.shields.io/badge/bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 #### &emsp; - Backend
-#### &emsp; <img src="https://img.shields.io/badge/Langchain-1C3C3C?style=for-the-badge&logo=Langchain&logoColor=white"> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=LangGraph&logoColor=white"> <img src="https://img.shields.io/badge/FastMCP-000000?style=for-the-badge&logo=FastMCP&logoColor=white"> <img src="https://img.shields.io/badge/fastAPI-009688?style=for-the-badge&logo=fastAPI&logoColor=white">
+#### &emsp; <img src="https://img.shields.io/badge/Langchain-1C3C3C?style=for-the-badge&logo=Langchain&logoColor=white"> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=LangGraph&logoColor=white"> <img src="https://img.shields.io/badge/FastMCP-000000?style=for-the-badge&logo=FastMCP&logoColor=white"> <img src="https://img.shields.io/badge/fastAPI-009688?style=for-the-badge&logo=fastAPI&logoColor=white"> <img src="https://img.shields.io/badge/OpenAI_SDK-412991?style=for-the-badge&logo=openai&logoColor=white">
 #### &emsp; - Database
-#### &emsp; <img src="https://img.shields.io/badge/Postgresql-4169E1?style=for-the-badge&logo=Postgresql&logoColor=white"> <img src="https://img.shields.io/badge/GreenPlum-4169E1?style=for-the-badge&logo=GreenPlum&logoColor=white"> <img src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=Redis&logoColor=white"> 
+#### &emsp; <img src="https://img.shields.io/badge/Postgresql-4169E1?style=for-the-badge&logo=Postgresql&logoColor=white"> <img src="https://img.shields.io/badge/Greenplum-4169E1?style=for-the-badge&logo=Greenplum&logoColor=white"> <img src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=Redis&logoColor=white"> <img src="https://img.shields.io/badge/Weaviate-00C29A?style=for-the-badge&logo=weaviate&logoColor=white">
 #### &emsp; - Infrastructure
-#### &emsp; <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=Docker&logoColor=white"/> <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=Kubernetes&logoColor=white"/> <img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=Keycloak&logoColor=white"/> <img src="https://img.shields.io/badge/kserve-40AEF0?style=for-the-badge&logo=kserve&logoColor=white"> <img src="https://img.shields.io/badge/katib-40AEF0?style=for-the-badge&logo=katib&logoColor=white"> <img src="https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=Amazon-S3&logoColor=white"/>
+#### &emsp; <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=Docker&logoColor=white"/> <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=Kubernetes&logoColor=white"/> <img src="https://img.shields.io/badge/vLLM-30A2FF?style=for-the-badge&logoColor=white"/> <img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=Keycloak&logoColor=white"/> <img src="https://img.shields.io/badge/kserve-40AEF0?style=for-the-badge&logo=kserve&logoColor=white"> <img src="https://img.shields.io/badge/katib-40AEF0?style=for-the-badge&logo=katib&logoColor=white"> <img src="https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=Amazon-S3&logoColor=white"/>
 
 <br>
 
@@ -46,7 +47,7 @@ Serving · AutoML 플랫폼 개발과 NER 모델 Training 경험이 있습니다
 
 |날짜|대회|모집|수상|프로젝트|링크|주관|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|2023.12.12|메타버스 아카데미 2기 최종 프로젝트|전체 58팀 , 대상 3팀|대상(장관상)|메타버스 라이프로깅 SNS '우리가족섬'|[Repo](https://github.com/min731/META_FINAL_PJT), [PPT](https://velog.io/@min0731/%EB%A9%94%ED%83%80%EB%B2%84%EC%8A%A4-%EB%9D%BC%EC%9D%B4%ED%94%84%EB%A1%9C%EA%B9%85-SNS-%EC%9A%B0%EB%A6%AC%EA%B0%80%EC%A1%B1%EC%84%AC-2),  [영상](https://www.youtube.com/watch?v=vKTtqw60PuQ)|정보통신산업진흥원|
+|2023.12.12|메타버스 아카데미 2기 최종 프로젝트|전체 58팀 , 대상 3팀|대상(과학기술정보통신부 장관상)|메타버스 라이프로깅 SNS '우리가족섬'|[Repo](https://github.com/min731/META_FINAL_PJT), [PPT](https://velog.io/@min0731/%EB%A9%94%ED%83%80%EB%B2%84%EC%8A%A4-%EB%9D%BC%EC%9D%B4%ED%94%84%EB%A1%9C%EA%B9%85-SNS-%EC%9A%B0%EB%A6%AC%EA%B0%80%EC%A1%B1%EC%84%AC-2),  [영상](https://www.youtube.com/watch?v=vKTtqw60PuQ)|정보통신산업진흥원|
 |2023.11.30|서울시 성동구 공공서비스 문제 해결 SW 개발 공모전|전체 118팀 , 본선 18팀|우수상, 성동구청장 특별상|차량주행데이터 활용 불법현수막 탐지 시스템|[Repo](https://github.com/min731/META_Yolo_OCR_ChatGPT_PJT/tree/main), [PPT](https://velog.io/@min0731/%EB%B6%88%EB%B2%95-%ED%98%84%EC%88%98%EB%A7%89-%ED%83%90%EC%A7%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B82),[영상](https://www.youtube.com/watch?v=UXZTP0jx1WQ)|정보통신산업진흥원|
 |2023.11.22|서울시 인공지능 아이디어 챌린지|전국 단위 모집, 본선 3팀|장려상|차량주행데이터 활용 불법현수막 탐지 시스템|[Repo](https://github.com/min731/META_Yolo_OCR_ChatGPT_PJT/tree/main), [PPT](https://velog.io/@min0731/%EB%B6%88%EB%B2%95-%ED%98%84%EC%88%98%EB%A7%89-%ED%83%90%EC%A7%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B82),[영상](https://www.youtube.com/watch?v=UXZTP0jx1WQ)|서울특별시 디지털정책관|
 |2023.11.02|고양시 스마트시티 아이디어톤|전국 단위 모집, 본선 6팀|최우수상|차량주행데이터 활용 불법현수막 탐지 시스템|[Repo](https://github.com/min731/META_Yolo_OCR_ChatGPT_PJT/tree/main), [PPT](https://velog.io/@min0731/%EB%B6%88%EB%B2%95-%ED%98%84%EC%88%98%EB%A7%89-%ED%83%90%EC%A7%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B82),[영상](https://www.youtube.com/watch?v=UXZTP0jx1WQ)|고양산업진흥원|
