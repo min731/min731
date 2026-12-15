@@ -25,7 +25,7 @@ Serving · AutoML 플랫폼 개발과 NER 모델 Training 경험이 있습니다
 |Organization|Period|Project|Description|Role|
 |:---:|:---:|:---:|:---:|:---:|
 |GENON|2026.06 - 현재|영업지점 AX<br>(2026.07 - 현재)|삼성카드 영업지점 LLM <br> 멀티 에이전트|에이전트 · MCP · 배치 서버 개발|
-|ENSSEL|2024.04 - 2026.06|DS Assistant<br>(2025.08 - 2026.06)|삼성 DS 사내 생성형 AI 서비스|LangChain · LangGraph 서버 <br> 개발 및 운영|
+|ENSSEL|2024.04 - 2026.05|DS Assistant<br>(2025.08 - 2026.05)|삼성 DS 사내 생성형 AI 서비스|LangChain · LangGraph 서버 <br> 개발 및 운영|
 |-|-|MARU LLM (POC)<br>(2025.07 - 2025.08)|주간 보고서 · 실적 데이터 <br> Agent 서비스|ChromaDB 임베딩 · 의도 분류 <br> Agent 프롬프팅|
 |-|-|AIP Platform<br>(2024.07 - 2025.04)|삼성 DS On-Premise <br> MLOps 플랫폼|KServe 서빙 · Katib AutoML · Keycloak 인증 시스템 구축|
 |-|-|QMS LLM<br>(2024.04 - 2024.06)|보고서 · 메일 생성 LLM <br>서비스|사원명 · 직급명 · 부서명 NER 모델 개발|
